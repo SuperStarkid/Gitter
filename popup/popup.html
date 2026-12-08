@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Portal to GitHub</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="popup">
+  <header><h1>Save solution</h1><button id="settings" type="button">Settings</button></header>
+  <button id="read" type="button">Read current problem</button>
+  <p id="portal-status" role="status"></p>
+  <form>
+    <label>Problem title <input name="title" maxlength="200" required></label>
+    <label>Language <select name="language" required></select></label>
+    <label>Code <textarea name="code" rows="7" spellcheck="false" required></textarea></label>
+    <button id="push" disabled>Push to GitHub</button>
+  </form>
+  <p id="status" role="status"></p>
+  <h2>Recent uploads</h2>
+  <ul id="history"></ul>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

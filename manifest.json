@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Portal to GitHub",
+  "version": "0.3.0",
+  "description": "Save coding solutions to a private GitHub repository.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "optional_host_permissions": [
+    "https://*/*"
+  ]
+}

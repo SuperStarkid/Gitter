@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; font: 15px/1.5 system-ui, sans-serif; }
+body { margin: 0 auto; padding: 1.25rem; max-width: 38rem; }
+body.popup { width: 330px; }
+header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+h1 { font-size: 1.35rem; margin: 0 0 1rem; }
+h2 { font-size: 1rem; margin: 1.25rem 0 .5rem; }
+form, label { display: grid; gap: .4rem; }
+form { gap: .85rem; }
+label.switch { display: flex; align-items: center; }
+input, textarea, select, button { font: inherit; padding: .45rem .55rem; border: 1px solid GrayText; border-radius: .4rem; }
+textarea { font-family: ui-monospace, monospace; resize: vertical; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+form button { background: #296046; color: white; border-color: transparent; }
+ul { padding-left: 1.2rem; overflow-wrap: anywhere; }
+li { margin-bottom: .6rem; }
+li button { margin-left: .4rem; padding: .1rem .4rem; }
+#selectors { display: grid; gap: .85rem; }
+#portal-status:empty { display: none; }
+#read { margin-bottom: .85rem; }
+.selector-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; align-items: end; }
+.selector-row button { background: transparent; color: CanvasText; border-color: GrayText; }
+#picker-tab-row[hidden] { display: none; }
